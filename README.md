@@ -257,6 +257,7 @@ OR
 | [mech-USPTO-31k](https://doi.org/10.6084/m9.figshare.24797220) | Reaction mechanisms (arrow-pushing) | 31,364 reactions | Literature-mined | CSV/SMILES |
 | [PMechDB (Polar Mechanism DB)](https://deeprxn.ics.uci.edu/pmechdb/download) | Elementary polar reaction steps | ~103k steps | Literature-mined | SMIRKS/JSON |
 | [RMechDB (Radical Mechanism DB)](https://deeprxn.ics.uci.edu/rmechdb) | Elementary radical reaction steps | ~5,500 steps | Literature-mined | SMIRKS |
+| [AI Science Tracker](https://aisciencetracker.org) | AI-enabled scientific results (incl. materials, chemistry), each linked to original sources with an evidence level | ~5,400 entries | Literature-mined | JSON/CSV (CC BY 4.0, open) |
 
 ---
 
