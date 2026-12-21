@@ -177,6 +177,7 @@ OR
 | [AstraZeneca ELN Buchwald–Hartwig](https://github.com/nsf-c-cas) | Real-world ELN reactions (C–N coupling) | 781 reactions | Experimental | UDM/CSV |
 | [Minerva HTE](https://github.com/schwallergroup/minerva) | Multi-objective reaction optimization | 1,632 reactions | Experimental | SURF/JSON |
 | [Space Mushroom Open Materials Database](https://zenodo.org/records/23718226) | Engineering materials (metals, polymers, ceramics, glasses) | 420 profiles (snapshot 2026-10-28) | Experimental, with source and test conditions per value | CSV (index) |
+| [ConcreteBench](https://github.com/Elwyn921/ConcreteBench) | Concrete mix proportions and compressive strength | 87,918 records (69,255 independent tests) from 81 public deposits | Experimental | Parquet/CSV |
 
 ---
 
