@@ -46,6 +46,7 @@ OR
 | Dataset | Domain | Size | Type | Format |
 | -------------------------------- | ------------------------- | -------------------------- | -------------- | ------------- |
 | [BOOM: Benchmarks for Out-Of-distribution Molecules](https://github.com/FLASK-LLNL/BOOM) | Small molecules | 10 Out-Of-Distribution Tasks (1M+ entries) | Computational | CSV |
+| [BondCurve-DB](https://doi.org/10.5281/zenodo.25661043) | Small molecules, multi-fidelity energies and molecular properties | 20,431 linked records, 77 tables (v0.10.0) | Computational benchmark (CC BY 4.0) | CSV |
 | [MSR-ACC/TAE25](https://doi.org/10.5281/zenodo.15387279) | Small molecules | 77k CCSD(T)/CBS atomization energies | Computational | JSON |
 | [OMat24 (Meta)](https://huggingface.co/datasets/fairchem/OMAT24) | Inorganic crystals | 110M DFT entries | Computational | JSON/HDF5 |
 | [OMol25 (Meta)](https://huggingface.co/facebook/OMol25) | Molecular chemistry | 100M+ DFT calculations | Computational | LMDB |
